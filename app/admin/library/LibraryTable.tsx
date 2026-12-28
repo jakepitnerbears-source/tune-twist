@@ -226,8 +226,8 @@ export default function LibraryTable({ songs }: { songs: Song[] }) {
           <tr className="text-left border-b border-[color:var(--color-border)]">
             <th className="pb-2 pr-4 text-xs font-semibold uppercase tracking-widest text-[color:var(--color-muted)] w-[28px]">#</th>
             <SortButton label="Title"      sortKey="title"      current={sortKey} dir={sortDir} onClick={handleSort} />
-            <SortButton label="Artist"     sortKey="artist"     current={sortKey} dir={sortDir} onClick={handleSort} />
             <th className="pb-2 pr-6 text-xs font-semibold uppercase tracking-widest text-[color:var(--color-muted)]">Synonym</th>
+            <SortButton label="Artist"     sortKey="artist"     current={sortKey} dir={sortDir} onClick={handleSort} />
             <SortButton label="Genre"      sortKey="genre"      current={sortKey} dir={sortDir} onClick={handleSort} />
             <SortButton label="Year"       sortKey="year"       current={sortKey} dir={sortDir} onClick={handleSort} />
           </tr>
@@ -242,8 +242,8 @@ export default function LibraryTable({ songs }: { songs: Song[] }) {
               >
                 <td className="py-2 pr-4 text-[color:var(--color-muted)] tabular-nums">{i + 1}</td>
                 <td className="py-2 pr-6 font-semibold text-white whitespace-nowrap">{song.title}</td>
-                <td className="py-2 pr-6 text-[color:var(--color-muted)] whitespace-nowrap">{song.artist}</td>
                 <td className="py-2 pr-6 text-white">{song.synonymTitle}</td>
+                <td className="py-2 pr-6 text-[color:var(--color-muted)] whitespace-nowrap">{song.artist}</td>
                 <td className="py-2 pr-6">
                   <span className={`text-xs font-semibold px-2 py-0.5 rounded-full whitespace-nowrap ${genreColor}`}>
                     {song.genre ?? "—"}
